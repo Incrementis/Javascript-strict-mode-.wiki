@@ -1,4 +1,4 @@
-### Welcome to the Javascript-strict-mode- wiki!
+# Welcome to the Javascript-strict-mode- wiki!
 
 Javascript has some troublesome features which can be solved by activating the ***strict mode***.
 This mode should be since ES5 backward compatible. That means early versions of js should ***ignore*** the mode.
