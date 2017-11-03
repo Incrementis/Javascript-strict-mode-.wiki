@@ -1,5 +1,9 @@
 # Welcome to the Javascript-strict-mode- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Javascript has some troublesome features which can be solved by activating the ***strict mode***.
 This mode should be since ES5 backward compatible. That means early versions of js should ***ignore*** the mode.
 
